@@ -1,0 +1,11 @@
+{
+  "name": "reddit-intent-radar",
+  "version": "0.1.0",
+  "description": "Find high-intent Reddit posts from niche subreddits and rank them by buying/pain intent.",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "license": "MIT"
+}

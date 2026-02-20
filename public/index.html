@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Reddit Intent Radar</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <header>
+        <p class="eyebrow">MVP • 2026-02-20</p>
+        <h1>Reddit Intent Radar</h1>
+        <p class="lead">
+          Find high-intent Reddit posts in niche communities before competitors do.
+          Paste your problem and keywords, scan subreddits, and get ranked outreach-ready leads.
+        </p>
+      </header>
+
+      <section class="panel">
+        <form id="scanForm">
+          <label>
+            Problem statement
+            <input id="problem" required value="looking for tools to find high intent leads from reddit" />
+          </label>
+
+          <label>
+            Keywords (comma separated)
+            <input id="keywords" value="high intent, leads, reddit, customer discovery, saas marketing" />
+          </label>
+
+          <label>
+            Subreddits (comma separated)
+            <input id="subreddits" value="SaaS,Entrepreneur,startups,smallbusiness" />
+          </label>
+
+          <div class="row">
+            <label>
+              Time window
+              <select id="time">
+                <option value="week">Past week</option>
+                <option value="month" selected>Past month</option>
+                <option value="year">Past year</option>
+                <option value="all">All time</option>
+              </select>
+            </label>
+            <label>
+              Max results
+              <input id="limit" type="number" min="5" max="50" value="20" />
+            </label>
+          </div>
+
+          <button type="submit">Scan Reddit</button>
+        </form>
+      </section>
+
+      <section class="panel" id="summary" hidden></section>
+      <section class="panel" id="results"></section>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
